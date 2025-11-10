@@ -1,0 +1,1 @@
+python check_partitions_generic.py --properties 121.properties
